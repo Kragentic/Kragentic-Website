@@ -1,7 +1,7 @@
-// import { NextResponse } from 'next/server';
+import { NextResponse } from 'next/server';
 // import { connectDB } from '../../../lib/DbConnection';
 // import UserDemo from '../../../models/UserDemo';
-//   export const runtime = 'edge';
+
 
 // // MongoDB connection
 //   await connectDB();
